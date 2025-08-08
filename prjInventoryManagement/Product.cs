@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace prjInventoryManagement
 {
-    class Product
+    public class Product
     {
-        public int Id { get; set; }
+        public int Id { get; set; }//strings and ints
         public string Name { get; set; }
         public int Quantity { get; set; }
         public int Price { get; set; }
